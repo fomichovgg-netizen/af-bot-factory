@@ -6,7 +6,7 @@ Controlled templates and streaming planning for legitimate, opt-in bots.
 
 ## Download / Скачать
 
-[**Complete pack ZIP**](af-bot-factory.zip) · 25 source files · [SHA-256](SHA256SUMS)
+[**Complete pack ZIP**](af-bot-factory.zip) · 26 files · [SHA-256](SHA256SUMS)
 
 Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
 [AI-START.md](AI-START.md). The archive contains the full folder structure,
